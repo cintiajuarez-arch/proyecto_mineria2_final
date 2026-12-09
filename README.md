@@ -64,7 +64,7 @@ Deposita la carpeta usage_events_stream/ (con sus archivos .jsonl) dentro de lan
 Paso 2: Cargar el Notebook en Google Colab
 Abre Google Colab.
 
-Sube el notebook del proyecto (01_entrega1_ingesta_bronze.ipynb).
+Sube el notebook del proyecto (Proyecto_final_CintiaJuarez.ipynb).
 
 Asegúrate de estar conectado a una instancia de runtime estándar (CPU es suficiente).
 
@@ -153,7 +153,7 @@ Para garantizar la calidad, auditabilidad y correcta promoción de datos a lo la
 
 ---
 
-## 🚀 Ejecución del Pipeline End-to-End (E2: Silver -> Gold -> Serving)
+## 🚀 Ejecución del Pipeline End-to-End (Silver -> Gold -> AstraDB -> Spark ML)
 
 ### Paso 1: Procesamiento y Calidad en Capa Silver
 1. Ejecutar la celda de perfilado cuantitativo de datos de Bronze.
